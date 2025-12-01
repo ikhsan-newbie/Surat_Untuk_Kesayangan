@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebuah Pesan Tulus dari Jantungku</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Great+Vibes&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Desain CSS Premium dan Responsif */
+        :root {
+            --primary-color: #d81b60; /* Merah Jambu Gelap */
+            --accent-color: #ff80ab; /* Pink Aksesori */
+            --bg-start: #f8bbd0; /* Pink muda */
+            --bg-end: #f4e9f7; /* Ungu sangat muda */
+            --text-color: #444444;
+            --font-serif: 'Playfair Display', serif;
+            --font-love: 'Great Vibes', cursive; /* Font Kaligrafi untuk Cinta */
+            --font-sans: 'Roboto', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px 10px;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            animation: fadeIn 1.2s ease-out;
+            /* Border Romantis */
+            border: 5px solid var(--accent-color);
+            border-style: double; /* Border Ganda untuk efek romantis */
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-family: var(--font-serif); 
+            color: var(--primary-color); 
+            font-size: 2.8em;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        h3 {
+            color: #7d7d7d;
+            font-weight: 300;
+            margin-top: 5px;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        .message {
+            margin-top: 15px;
+            line-height: 1.8;
+            font-size: 1.05em;
+            text-align: justify; /* Rata Kanan-Kiri */
+            padding: 0 5px;
+        }
+        .message p {
+            margin-bottom: 20px;
+        }
+        .highlight {
+            font-weight: 700;
+            color: var(--primary-color); 
+        }
+
+        /* Styling Khusus untuk Kalimat Cinta */
+        .love-declaration {
+            margin: 30px 0;
+            padding: 20px 10px;
+            background-color: #fff3f8; /* Latar belakang lembut */
+            border-radius: 10px;
+        }
+        .love-declaration p {
+            font-family: var(--font-love); 
+            color: var(--primary-color); 
+            font-size: 2.5em; /* Ukuran font lebih besar */
+            text-align: center; /* Rata Tengah */
+            line-height: 1.2;
+            margin: 0;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .signature {
+            margin-top: 20px;
+            font-weight: 400;
+            font-size: 1.1em;
+            color: var(--text-color);
+            text-align: right;
+            padding-top: 10px;
+        }
+        .signature strong {
+            display: block;
+            font-size: 1.4em;
+            margin-top: 5px;
+            color: var(--primary-color);
+            font-family: var(--font-serif);
+        }
+        .button-area {
+            margin-top: 40px;
+        }
+        /* ... (Styling Tombol dan Hidden Content tetap sama) ... */
+        .apology-button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 700;
+            box-shadow: 0 5px 15px rgba(216, 27, 96, 0.4);
+        }
+        .apology-button:hover {
+            background-color: #a00037;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(216, 27, 96, 0.6);
+        }
+        #hidden-content {
+            display: none; 
+            background-color: #fff3f8; /* Warna serasi */
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 25px;
+            border: 2px dashed var(--accent-color);
+            font-size: 1.05em;
+        }
+        .cta-wa a {
+            color: #25D366; 
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 0.95em;
+            padding: 8px 15px;
+            border: 1px solid #25D366;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .cta-wa a:hover {
+            background-color: #e6ffed;
+        }
+
+        /* Media Queries untuk Responsif */
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+                margin: 10px;
+                border-style: solid; /* Ganti border double ke solid di layar kecil */
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .love-declaration p {
+                font-size: 1.8em; /* Ukuran font dikecilkan di HP */
+            }
+            .apology-button {
+                width: 100%;
+                padding: 15px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Untuk Perempuan yang Lagi Marah dan Kesal Padaku..</h1>
+        <h3>— Hai Sayangku —</h3>
+
+        <div class="message">
+            <p>Hai Sayangku, kondisi kita sekarang sedikit tidak baik-baik saja ya.. Aku kesal ke kamu karena masalah kemarin, dan kamu juga kesal sama aku karena masalah kecurigaan kamu. Tapi walaupun itu semua, aku tidak melupakan janji kita sabtu kemarin, untuk membuat surat izin ini.</p>
+            
+            <p>Sesuai dengan jargon yang selalu kamu pakai, bahwa besok hari Selasa adalah jadwal kita yang tidak bisa di cancel ataupun diwakilkan. Sehubungan dengan kesibukan kita masing-masing yang kemarin sudah kita bahas bersama, maka dari itu aku sampaikan permohonan maaf yang sebesar-besarnya bahwa aku <span class="highlight">tidak bisa hadir</span> ke hadapan kamu Sayang pada hari selasa besok.</p>
+
+            <p>Semoga, ketidak hadiran aku besok dihadapan kamu tidak mengurangi sedikitpun rasa sayang kamu ke aku. Jangan tanya aku, tentu rasa sayang aku tidak mungkin berkurang cuma karena hal itu.</p>
+
+            <p>Selanjutnya, aku berharap semoga kita selalu baik-baik saja. Semoga kita selalu berusaha untuk bisa meminimalisir permasalahan yang selalu muncul diantara kita. Semoga kita selalu diberikan kekuatan untuk melawan ego kita masing-masing. Dan semoga kita selalu bisa untuk berada di titik nalar yang rasional bersama. Yaitu aku bisa mengerti perasaan kamu, dan kamu bisa memahami penalaran aku.</p>
+
+            <p>Mungkin itu yang bisa aku sampaikan Sayang.. Mohon maaf jika ada kata-kata yang salah..</p>
+        </div>
+
+        <div class="love-declaration">
+            <p>Aku Sayang Sama Kamu..</p>
+            <p>Sayang banget..</p>
+            <p>I Love You Sayangku..</p>
+        </div>
+
+        <div class="signature">
+            — Dari **<strong>(Ikhsan Hattaki Batutah)</strong>**
+        </div>
+        
+        <div class="button-area">
+            <button class="apology-button" id="reveal-button" onclick="revealMessage()">
+                Klik di Sini untuk Pesan Tambahan Dariku
+            </button>
+            
+            <div id="hidden-content">
+                <p>Semoga kita cepat membaik ya, dan cepat untuk saling bertukar kerinduan pada saat bertemu nanti. Aku akan segera menjadwalkan ulang janji kita!</p>
+                <div class="cta-wa">
+                    <a id="whatsapp-link" href="https://wa.me/6282123766318?text=Aku%20sudah%20baca%20suratmu.%20Walau%20aku%20kesal%2C%20tapi%20aku%20juga%20sayang%20kamu.%20%E2%9D%A4" target="_blank">
+                        KLIK UNTUK BALASAN MAAF & KERINDUAN (LEWAT WHATSAPP)
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Fungsi untuk menampilkan pesan tersembunyi
+        function revealMessage() {
+            var hiddenDiv = document.getElementById('hidden-content');
+            var button = document.getElementById('reveal-button');
+
+            if (hiddenDiv.style.display === "none") {
+                hiddenDiv.style.display = "block";
+                button.textContent = "Pesan Tambahan Sudah Terbuka (Aku Tunggu Jawabannya!)";
