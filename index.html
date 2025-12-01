@@ -225,6 +225,14 @@
             var hiddenDiv = document.getElementById('hidden-content');
             var button = document.getElementById('reveal-button');
 
-            if (hiddenDiv.style.display === "none") {
+            // Logika Perbaikan: Memastikan elemen tersembunyi terbuka,
+            // baik ketika display-nya 'none' maupun string kosong.
+            if (hiddenDiv.style.display === "none" || hiddenDiv.style.display === "") {
                 hiddenDiv.style.display = "block";
                 button.textContent = "Pesan Tambahan Sudah Terbuka (Aku Tunggu Jawabannya!)";
+                button.style.backgroundColor = "#a00037"; // Mengubah warna tombol setelah diklik
+            }
+        }
+    </script>
+</body>
+</html>
